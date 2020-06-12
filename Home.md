@@ -1,4 +1,4 @@
-Welcome to the WTBW_Lib wiki!
+Welcome to the WTBW Lib wiki!
 
 As this is a library mod, mostly for internal use; this wiki will be short.
 At least for now.
